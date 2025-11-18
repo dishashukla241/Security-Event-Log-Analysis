@@ -1,4 +1,4 @@
-## Security Event Log Analysis
+# Security Event Log Analysis
 
 ## Project Overview
 This project demonstrates the analysis of system logs on Kali Linux to identify potential security risks. It simulates authentication failures, sudo activity, SSH login attempts, and user account creation/deletion, providing visibility into brute-force attempts, privilege escalation, and insider threats.
